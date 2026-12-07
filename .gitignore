@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Large local datasets and caches
+*.nc
+*.nc4
+*.h5
+*.hdf5
+*.zarr/
+data/cache/
+cache/
+
+# System and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
